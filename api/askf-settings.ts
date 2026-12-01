@@ -19,7 +19,7 @@ function validSettings(value: unknown): value is AskfMonitorSettings {
   const settings = value as Partial<AskfMonitorSettings>;
   return (settings.frequency === 'daily' || settings.frequency === 'weekly') &&
     settings.weekday === 2 &&
-    settings.hour === 18 &&
+    settings.hour === 14 &&
     settings.timeZone === 'Europe/Istanbul';
 }
 

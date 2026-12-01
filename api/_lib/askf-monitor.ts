@@ -81,7 +81,7 @@ export async function runAskfCheck(trigger: 'cron' | 'manual'): Promise<AskfChec
 
     const settings = storedSettings ?? defaultAskfMonitorSettings;
     if (trigger === 'cron' && !shouldRunScheduledCheck(settings, attemptedAt)) {
-      return { status: 'skipped', reason: 'Haftalık kontrol günü değil; bir sonraki Salı 18:00 bekleniyor.' };
+      return { status: 'skipped', reason: 'Haftalık kontrol günü değil; bir sonraki Salı 14:00 bekleniyor.' };
     }
     if (pending) return { status: 'pending_exists', pending };
     const lockVerdict = evaluateRunLock(status, attemptedAt);

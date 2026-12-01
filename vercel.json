@@ -3,7 +3,7 @@
   "crons": [
     {
       "path": "/api/cron-askf",
-      "schedule": "0 15 * * *"
+      "schedule": "0 11 * * 2"
     }
   ],
   "rewrites": [
